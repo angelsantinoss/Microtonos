@@ -10,13 +10,7 @@ de los números reales
 while ejecutando:
     elif opcion == 2:
         else:
-            try:
-                if 
-    
-                
-
-
-private int 
+            try:private int 
 
 
 public static void main(String[] args) {
@@ -28,8 +22,7 @@ Valida la entrada
 Realiza una operación (suma, resta, multiplicación o división)
 Maneja errores comunes (entrada inválida, división por cero)
 Esto se ajusta a la definición básica de programación en Python según la documentación oficial, donde se explica cómo usar entrada/salida, funciones y control de flujo 
-
-
+if:("oficial, donde se explica cómo usar entrada/salida, funciones y control de flujo 
 def solicitar_numero(mensaje):
     """Pide un número al usuario y valida que sea flotante."""
 Código:}}}}}
