@@ -11,20 +11,12 @@ while ejecutando:
     elif opcion == 2:
         else:
             try:
-                if cantidad
-                #for i in range (1, cantidad +1):
-                frecuencia = [440,440,587,880,784,740,659]
-                winsound.Beep()nota_actual,duracion_actual)
-                time.sleep(https://www.youtube.com/watch?v=v0JZfgLqI2U&list=RDv0JZfgLqI2U)
-                .diedlonely, énouement - stellar [8D MUSIC 🎶]
-                °Propiedad transitativa de una cerradura de la suma 
-                °Propiedad conmutativa de la suma°Propiedad asociativa de la suma
-                °Propiedad asociativa de la suma:Si a + b son números reales, entonces a + b + c = a + ( b + c)
-                This won't compile:
-public class Duck{
+                if 
+    
+                
 
 
-private int size:
+private int 
 
 
 public static void main(String[] args) {
@@ -36,12 +28,6 @@ Valida la entrada
 Realiza una operación (suma, resta, multiplicación o división)
 Maneja errores comunes (entrada inválida, división por cero)
 Esto se ajusta a la definición básica de programación en Python según la documentación oficial, donde se explica cómo usar entrada/salida, funciones y control de flujo 
-1
-.
-#!/usr/bin/env python3
-
-
-# Calculadora simple con validación y manejo de errores
 
 
 def solicitar_numero(mensaje):
@@ -56,18 +42,14 @@ cantidad = int(input("¿Cuántos microtonos quieres activar?: "))
 if cantidad <= 0:
     print("Tienes que activar  al menos 1 microtono")
 import winsound
-# librería que permite activar sonidos
+
 import timeprint(""===Simulador de microtonos ==="")
 print(f"MicrotonoAltGr + Shift +{) }")12 microtonos disponibles para utilizar 
 + Selector de color de texto 1: red 
                              2: solarized ligth
                              3: solarized dark
-                             while ejecutando:
-                                elif opcion == 2:
-                                    else:
-                                        try:
-                                            else:
-                                                #print
+                             
+                            while ejecutando:  #print
                                                 #win.sound.BaseException# time.sleep(0.05)
                                                 frecuencias= ([])
                                                 duraciones= 
@@ -75,3 +57,5 @@ print(f"MicrotonoAltGr + Shift +{) }")12 microtonos disponibles para utilizar
 
 
 
+
+                                              
