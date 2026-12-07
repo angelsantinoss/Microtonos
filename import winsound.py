@@ -1,28 +1,4 @@
-import winsound
 
-#Libreria que permite activar sonidos
-import time 
-print(""===Simulador de microtonos===")")
-Propiedades fundamentales de la suma y el producto
-de los números reales
-°Propiedad de cerradura de la suma:si a y b son números reales, entonces (a + b) es un numero real
-°Propiedad conmutativa
-while ejecutando:
-    elif opcion == 2:
-        else:
-            try:
-                if cantidad
-                #for i in range (1, cantidad +1):
-                frecuencia = [440,440,587,880,784,740,659]
-                winsound.Beep()nota_actual,duracion_actual)
-                time.sleep(https://www.youtube.com/watch?v=v0JZfgLqI2U&list=RDv0JZfgLqI2U)
-                .diedlonely, énouement - stellar [8D MUSIC 🎶]
-
-so tired.
-267 suscriptores
-°Propiedad de cerradura de la suma: si a y b son números reales , entonces (a+ b) es un número real.
-°Propiedad de cerradura de la suma:si a y b son número reales, entonces (a + b) es un número real.
-import winsound
 
 #Libreria que permite activar sonidos
 import time 
