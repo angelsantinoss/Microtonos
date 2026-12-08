@@ -1,15 +1,4 @@
 
-
-#Libreria que permite activar sonidos
-import time 
-print(""===Simulador de microtonos===")")
-Propiedades fundamentales de la suma y el producto
-de los números reales
-°Propiedad de cerradura de la suma:si a y b son números reales, entonces (a + b) es un numero real
-°Propiedad conmutativa
-while ejecutando:
-    elif opcion == 2:
-        else:Realiza una operación (suma, resta, multiplicación o división)
 Maneja errores comunes (entrada inválida, división por cero)
 Esto se ajusta a la definición básica de programación en Python según la documentación oficial, donde se explica cómo usar entrada/salida
             try:private int 
